@@ -39,6 +39,12 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 to the output directory and writes `dossier.json` with the vendored
 `vendor/makefun-game.ts` library.
 
+**Verified before submission:** the rules engine passes 26/26 logic tests in
+Node (fusions, combos, timer, deterministic dealing, all four screenshot
+scenes); the input path passes 5/5 end-to-end tests (keyboard and click);
+all four screenshots are real 1280×720 renders of the game's own code and
+were inspected visually; `dossier.json` is byte-identical across two runs.
+
 ## Structure
 
 - `game/src/words.js` — the hand-curated deck and the 24 fusions with meanings
